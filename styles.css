@@ -21,6 +21,12 @@
 /* -- GLOBAL -- */
 body {
   margin: 0;
+  font-family: "Roboto";
+}
+
+h1, h2, h3 {
+  font-family: "Bebas Neue";
+  color: #384e77;
 }
 
 img {
