@@ -1,3 +1,9 @@
+# Flaticon
+https://www.flaticon.com/
+
+# Google Icons
+https://fonts.google.com/icons
+
 ## Empty house
 
 https://www.flaticon.com/free-icon/home_1946488?term=house&page=1&position=3&origin=search&related_id=1946488
@@ -25,3 +31,6 @@ https://www.flaticon.com/free-icon/css-3_732190?term=css&page=1&position=1&origi
 ## JS Logo
 
 https://www.flaticon.com/free-icon/js_5968292?term=js&page=1&position=2&origin=search&related_id=5968292
+
+
+
