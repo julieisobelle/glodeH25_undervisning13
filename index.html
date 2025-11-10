@@ -16,7 +16,7 @@
   <body>
     <!-- Body = innhold til nettsiden -->
     <header class="header">
-      <img class="logo" alt="Placeholder" src="" />
+      <img class="logo" alt="Placeholder" src="icons/bracket.png" />
 
       <nav>
         <ul class="navList">
@@ -32,11 +32,13 @@
             <li>Prosjekter</li>
           </a>
         </ul>
+
+        <img class="hidden" src="icons/hamburger.png" alt="Hamburger menu">
       </nav>
     </header>
 
     <main>
-      <section class="section sectionHero">
+      <section id="hjem" class="section sectionHero">
         <!-- Hjem -->
         <h1>Lorem, ipsum dolor.</h1>
         <div class="heroIntro">
@@ -62,7 +64,7 @@
             <p>Lorem ipsum dolor sit amet.</p>
             <img
               class="icon"
-              src="images/downArrow.png"
+              src="icons/arrowDown.png"
               alt="Arrow Down Icon"
             />
           </div>
@@ -73,7 +75,7 @@
         </div>
       </section>
 
-      <section class="section sectionAbout">
+      <section id="ommeg" class="section sectionAbout">
         <!-- Om meg -->
         <h2>Lorem ipsum dolor sit.</h2>
         <div class="aboutIntro">
@@ -101,7 +103,7 @@
             <p>Lorem ipsum dolor sit amet.</p>
             <img
               class="icon"
-              src="images/downArrow.png"
+              src="icons/arrowDown.png"
               alt="Arrow Down Icon"
             />
           </div>
@@ -112,7 +114,7 @@
         </div>
       </section>
 
-      <section class="section sectionProjects">
+      <section id="prosjekter" class="section sectionProjects">
         <!-- Prosjekter -->
         <div class="projectCard">
           <h3>Prosjekt overskrift</h3>
@@ -121,6 +123,11 @@
             alt="Prosjektbilde"
           />
           <p>Prosjekt tekst</p>
+          <div class="langContainer">
+            <img class="icon" src="icons/html5.png" alt="HTML icon">
+            <img class="icon" src="icons/css3.png" alt="CSS icon">
+            <img class="icon" src="icons/js.png" alt="JS icon">
+          </div>
         </div>
 
         <div class="projectCard">
@@ -130,6 +137,11 @@
             alt="Prosjektbilde"
           />
           <p>Prosjekt tekst</p>
+          <div class="langContainer">
+            <img class="icon" src="icons/html5.png" alt="HTML icon">
+            <img class="icon" src="icons/css3.png" alt="CSS icon">
+            <img class="icon" src="icons/js.png" alt="JS icon">
+          </div>
         </div>
 
         <div class="projectCard">
@@ -139,6 +151,11 @@
             alt="Prosjektbilde"
           />
           <p>Prosjekt tekst</p>
+          <div class="langContainer">
+            <img class="icon" src="icons/html5.png" alt="HTML icon">
+            <img class="icon" src="icons/css3.png" alt="CSS icon">
+            <img class="icon" src="icons/js.png" alt="JS icon">
+          </div>
         </div>
       </section>
     </main>
@@ -146,7 +163,7 @@
     <footer class="footer">
       <p>Laget av Julie Hauge</p>
       <a class="contact" href="https://github.com/julieisobelle">
-        <img src="" alt="Placeholder" />
+        <img src="icons/github.png" alt="Placeholder" />
         <p>Finn meg på github for å se mer</p>
       </a>
     </footer>
